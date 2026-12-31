@@ -5,9 +5,9 @@ export const en: SiteContent = {
   meta: {
     title: 'Francesc | Applied AI Projects & Consulting',
     description:
-      'A showcase of applied AI projects, plus AI product consulting, MLOps and real estate advisory for US clients. Message us on Telegram.',
+      'A showcase of applied AI projects, plus AI product consulting, MLOps and real estate advisory. Message us on Telegram.',
     ogLocale: 'en_US',
-    altLocale: 'es_US',
+    altLocale: 'es_ES',
     ogImage: '/opengraph-image',
     ogImageAlt: 'Francesc — Applied AI, from idea to working product',
   },
@@ -27,7 +27,7 @@ export const en: SiteContent = {
       label: 'ES',
       href: '/es',
       ariaLabel: 'Read this page in Spanish',
-      lang: 'es-US',
+      lang: 'es',
     },
   },
   hero: {
@@ -38,7 +38,7 @@ export const en: SiteContent = {
     },
     titleLead: 'Applied AI,',
     titleAccent: 'from idea to working product.',
-    lead: 'Francesc designs and builds applied AI products and advises companies across the United States on AI strategy, implementation, data and MLOps. Real estate is one of the sectors we serve.',
+    lead: 'Francesc designs and builds applied AI products and advises companies on AI strategy, implementation, data and MLOps. Real estate is one of the sectors we serve.',
     primaryCta: 'See projects',
     telegramCta: 'Message on Telegram',
     telegramAria: 'Chat with us on Telegram',
@@ -94,7 +94,7 @@ export const en: SiteContent = {
   services: {
     eyebrow: 'Capabilities',
     title: 'Services',
-    lead: 'Three services for US companies and investors. Every engagement starts with a short assessment so scope and effort are grounded in your case.',
+    lead: 'Three services for companies and investors. Every engagement starts with a short assessment so scope and effort are grounded in your case.',
     labels: {
       whoFor: 'Who it is for',
       problem: 'Problem it solves',
@@ -142,7 +142,7 @@ export const en: SiteContent = {
         id: 'advisory',
         name: 'Real Estate Advisory & Portfolio Management',
         whoFor:
-          'Property owners and investors in the United States who want decisions backed by analysis and due diligence.',
+          'Property owners and investors who want decisions backed by analysis and due diligence.',
         problem:
           'Acquisitions, sales and portfolio decisions made without structured numbers or proper due diligence.',
         scope:
@@ -212,7 +212,7 @@ export const en: SiteContent = {
       {
         question: 'Who is Francesc?',
         answer:
-          'Francesc is an applied AI studio operated by Francesc LLC. It designs and builds AI products, and advises companies in the United States on AI product strategy, implementation, data and MLOps. Real estate is one of the sectors it serves.',
+          'Francesc is an applied AI studio operated by Francesc LLC. It designs and builds AI products, and advises companies on AI product strategy, implementation, data and MLOps. Real estate is one of the sectors it serves.',
       },
       {
         question: 'What projects are shown on this site?',
@@ -259,10 +259,19 @@ export const en: SiteContent = {
       { label: 'Terms of Service', href: LEGAL.terms },
       { label: 'Cookie Policy', href: LEGAL.cookies },
     ],
-    social: [
-      { label: 'X', href: SOCIAL.x },
-      { label: 'LinkedIn', href: SOCIAL.linkedin },
-    ],
+    social: [{ label: 'LinkedIn', href: SOCIAL.linkedin }],
     rights: 'All rights reserved.',
+  },
+  contact: {
+    copyEmail: 'Copy email address',
+    emailCopied: 'Email address copied to clipboard.',
+  },
+  cookieBanner: {
+    message:
+      'We use essential cookies to run this site. With your consent we also use analytics cookies to understand how the site is used.',
+    accept: 'Accept analytics',
+    reject: 'Essential only',
+    policyLabel: 'Cookie Policy',
+    settings: 'Cookie settings',
   },
 }

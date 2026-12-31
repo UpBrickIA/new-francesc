@@ -1,13 +1,12 @@
 import type { Lang, SiteContent } from '@/lib/content/types'
-import { LEGAL_NAME, SITE_URL, SOCIAL } from '@/lib/site'
+import { DNB_PROFILE_URL, LEGAL_NAME, SITE_URL, SOCIAL } from '@/lib/site'
 
-const LANG_TAGS: Record<Lang, string> = { en: 'en-US', es: 'es-US' }
+const LANG_TAGS: Record<Lang, string> = { en: 'en', es: 'es' }
 const PATHS: Record<Lang, string> = { en: '/', es: '/es' }
 
 export function buildJsonLd(content: SiteContent, lang: Lang) {
   const home = `${SITE_URL}${PATHS[lang]}`
   const organizationId = `${SITE_URL}/#organization`
-  const areaServed = { '@type': 'Country', name: 'United States' }
 
   const organization = {
     '@type': 'Organization',
@@ -17,8 +16,7 @@ export function buildJsonLd(content: SiteContent, lang: Lang) {
     url: `${SITE_URL}/`,
     logo: `${SITE_URL}/images/francesc-mark.png`,
     description: content.meta.description,
-    areaServed,
-    sameAs: [SOCIAL.x, SOCIAL.linkedin],
+    sameAs: [SOCIAL.linkedin, DNB_PROFILE_URL],
   }
 
   const website = {
@@ -37,7 +35,6 @@ export function buildJsonLd(content: SiteContent, lang: Lang) {
     serviceType: service.name,
     description: `${service.whoFor} ${service.scope}`,
     provider: { '@id': organizationId },
-    areaServed,
     url: `${home}#services`,
   }))
 

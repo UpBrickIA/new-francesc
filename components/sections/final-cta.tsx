@@ -1,11 +1,11 @@
-import { Mail } from 'lucide-react'
 import { ActionLink } from '@/components/action-link'
+import { EmailActions } from '@/components/email-contact'
 import { TelegramIcon } from '@/components/telegram-icon'
 import type { SiteContent } from '@/lib/content/types'
 import { CONTACT_EMAIL, getTelegramLink } from '@/lib/site'
 
 export function FinalCta({ content }: { content: SiteContent }) {
-  const { finalCta, hero } = content
+  const { finalCta, hero, contact } = content
   const telegram = getTelegramLink()
 
   return (
@@ -39,14 +39,12 @@ export function FinalCta({ content }: { content: SiteContent }) {
               {finalCta.telegramCta}
             </ActionLink>
           ) : null}
-          <ActionLink
-            href={`mailto:${CONTACT_EMAIL}`}
+          <EmailActions
+            email={CONTACT_EMAIL}
+            mailAriaLabel={finalCta.emailAria}
             variant={telegram ? 'outline' : 'primary'}
-            icon={<Mail aria-hidden className="h-4 w-4" />}
-            ariaLabel={finalCta.emailAria}
-          >
-            {CONTACT_EMAIL}
-          </ActionLink>
+            labels={contact}
+          />
         </div>
 
         <p className="mt-6 text-sm text-muted/85">{finalCta.note}</p>

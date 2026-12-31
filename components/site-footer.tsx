@@ -1,6 +1,10 @@
-import Image from 'next/image'
-import type { LinkItem, SiteContent } from '@/lib/content/types'
-import { CONTACT_EMAIL, LEGAL_NAME } from '@/lib/site'
+import Link from 'next/link'
+import { BrandLockup } from '@/components/brand-lockup'
+import { CookieSettingsButton } from '@/components/cookie-consent'
+import { DnbSeal } from '@/components/dnb-seal'
+import { EmailInlineLink } from '@/components/email-contact'
+import type { Lang, LinkItem, SiteContent } from '@/lib/content/types'
+import { CONTACT_EMAIL, COPYRIGHT_YEAR, LEGAL_NAME } from '@/lib/site'
 
 function FooterGroup({
   title,
@@ -33,35 +37,24 @@ function FooterGroup({
   )
 }
 
-export function SiteFooter({ content }: { content: SiteContent }) {
-  const { footer } = content
-  const year = new Date().getFullYear()
+export function SiteFooter({ content, lang }: { content: SiteContent; lang: Lang }) {
+  const { footer, contact, cookieBanner, header } = content
+  const homeHref = lang === 'en' ? '/' : '/es'
 
   return (
     <footer className="border-t border-border">
       <div className="mx-auto max-w-6xl px-5 py-14 sm:px-8 sm:py-16">
         <div className="flex flex-col gap-12 md:flex-row md:items-start md:justify-between">
           <div className="max-w-sm">
-            <div className="flex items-center gap-3">
-              <Image
-                src="/images/francesc-mark.png"
-                alt=""
-                aria-hidden
-                width={188}
-                height={200}
-                className="h-10 w-auto"
-              />
-              <span className="font-display text-2xl font-extrabold italic tracking-[-0.01em] text-foreground">
-                FRANCESC
-              </span>
-            </div>
-            <p className="mt-4 text-sm leading-relaxed text-muted">{footer.tagline}</p>
-            <a
-              href={`mailto:${CONTACT_EMAIL}`}
-              className="mt-4 inline-block text-sm font-medium text-foreground underline-offset-4 hover:underline"
+            <Link
+              href={homeHref}
+              aria-label={header.homeLabel}
+              className="header-gradient inline-flex items-center rounded-xl px-3.5 py-2.5 shadow-[0_1px_0_rgba(0,0,0,0.28)]"
             >
-              {CONTACT_EMAIL}
-            </a>
+              <BrandLockup />
+            </Link>
+            <p className="mt-4 text-sm leading-relaxed text-muted">{footer.tagline}</p>
+            <EmailInlineLink email={CONTACT_EMAIL} labels={contact} />
           </div>
 
           <div className="grid grid-cols-2 gap-10 sm:gap-20">
@@ -70,8 +63,12 @@ export function SiteFooter({ content }: { content: SiteContent }) {
           </div>
         </div>
 
-        <div className="mt-12 border-t border-border pt-6">
-          <p className="text-xs text-muted/80">{`© ${year} ${LEGAL_NAME}. ${footer.rights}`}</p>
+        <div className="mt-12 flex flex-col gap-6 border-t border-border pt-6 sm:flex-row sm:items-end sm:justify-between">
+          <div className="flex flex-col items-start gap-3">
+            <p className="text-xs text-muted/80">{`© ${COPYRIGHT_YEAR} ${LEGAL_NAME}. ${footer.rights}`}</p>
+            <CookieSettingsButton label={cookieBanner.settings} />
+          </div>
+          <DnbSeal />
         </div>
       </div>
     </footer>

@@ -4,8 +4,8 @@ import { SITE_URL } from '@/lib/site'
 export default function sitemap(): MetadataRoute.Sitemap {
   const lastModified = new Date()
   const languages = {
-    'en-US': `${SITE_URL}/`,
-    'es-US': `${SITE_URL}/es`,
+    en: `${SITE_URL}/`,
+    es: `${SITE_URL}/es`,
   }
 
   return [

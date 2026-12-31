@@ -2,9 +2,9 @@ export const SITE_URL = 'https://francesc.cc'
 export const LEGAL_NAME = 'Francesc LLC'
 export const CONTACT_EMAIL = 'sales@francesc.cc'
 export const PROJECT_LINK_REIC = 'https://reic.francesc.cc/'
+export const COPYRIGHT_YEAR = 2027
 
 export const SOCIAL = {
-  x: 'https://x.com/Francesc_llc',
   linkedin: 'https://www.linkedin.com/company/francesc-llc',
 }
 
@@ -14,17 +14,15 @@ export const LEGAL = {
   cookies: 'https://francesc.cc/cookies/',
 }
 
-// Single source for the Telegram link. Set NEXT_PUBLIC_TELEGRAM_URL to
-// https://t.me/+<number> once the number is available.
-const telegramUrl = (process.env.NEXT_PUBLIC_TELEGRAM_URL ?? '').trim()
-const isPreviewEnvironment = process.env.NODE_ENV !== 'production'
+export const DNB_DUNS = 'c35a5eb8133575aece8d7162dbc380a9'
+export const DNB_PROFILE_URL =
+  'https://www.dnb.com/business-directory/company-profiles/francesc-llc.c35a5eb8133575aece8d7162dbc380a9?referrer=SmallBusinessBadge'
+
+export const TELEGRAM_URL = 'https://t.me/+34617447486'
 
 export type TelegramLink = { href: string; external: boolean }
 
-export function getTelegramLink(): TelegramLink | null {
-  if (telegramUrl) return { href: telegramUrl, external: true }
-  // Without a number the Telegram entry points stay visible only in preview
-  // and lead to the contact section instead of an invented URL.
-  if (isPreviewEnvironment) return { href: '#contact', external: false }
-  return null
+// Single source for the Telegram link used by every CTA on the site.
+export function getTelegramLink(): TelegramLink {
+  return { href: TELEGRAM_URL, external: true }
 }

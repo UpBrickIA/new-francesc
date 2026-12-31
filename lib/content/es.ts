@@ -5,8 +5,8 @@ export const es: SiteContent = {
   meta: {
     title: 'Francesc | Proyectos de IA aplicada y consultoría',
     description:
-      'Proyectos de IA aplicada, consultoría de producto, MLOps y asesoría inmobiliaria para clientes de EE. UU. Escríbenos por Telegram.',
-    ogLocale: 'es_US',
+      'Proyectos de IA aplicada, consultoría de producto, MLOps y asesoría inmobiliaria. Escríbenos por Telegram.',
+    ogLocale: 'es_ES',
     altLocale: 'en_US',
     ogImage: '/es/opengraph-image',
     ogImageAlt: 'Francesc — IA aplicada, de la idea al producto que funciona',
@@ -27,7 +27,7 @@ export const es: SiteContent = {
       label: 'EN',
       href: '/',
       ariaLabel: 'Read this page in English',
-      lang: 'en-US',
+      lang: 'en',
     },
   },
   hero: {
@@ -38,7 +38,7 @@ export const es: SiteContent = {
     },
     titleLead: 'IA aplicada,',
     titleAccent: 'de la idea al producto que funciona.',
-    lead: 'Francesc diseña y construye productos de IA aplicada y asesora a empresas de Estados Unidos en estrategia de IA, implementación, datos y MLOps. El sector inmobiliario es una de las áreas que cubrimos.',
+    lead: 'Francesc diseña y construye productos de IA aplicada y asesora a empresas en estrategia de IA, implementación, datos y MLOps. El sector inmobiliario es una de las áreas que cubrimos.',
     primaryCta: 'Ver proyectos',
     telegramCta: 'Escríbenos por Telegram',
     telegramAria: 'Escríbenos por Telegram',
@@ -94,7 +94,7 @@ export const es: SiteContent = {
   services: {
     eyebrow: 'Capacidades',
     title: 'Servicios',
-    lead: 'Tres servicios para empresas e inversores de Estados Unidos. Cada colaboración empieza con un diagnóstico breve para que el alcance y el esfuerzo partan de tu caso concreto.',
+    lead: 'Tres servicios para empresas e inversores. Cada colaboración empieza con un diagnóstico breve para que el alcance y el esfuerzo partan de tu caso concreto.',
     labels: {
       whoFor: 'Para quién es',
       problem: 'Problema que resuelve',
@@ -142,7 +142,7 @@ export const es: SiteContent = {
         id: 'advisory',
         name: 'Asesoría inmobiliaria y gestión de portfolio',
         whoFor:
-          'Propietarios e inversores en Estados Unidos que quieren decisiones respaldadas por análisis y due diligence.',
+          'Propietarios e inversores que quieren decisiones respaldadas por análisis y due diligence.',
         problem:
           'Compras, ventas y decisiones de portfolio sin números estructurados ni la debida diligencia.',
         scope:
@@ -212,7 +212,7 @@ export const es: SiteContent = {
       {
         question: '¿Quién es Francesc?',
         answer:
-          'Francesc es un estudio de IA aplicada operado por Francesc LLC. Diseña y construye productos de IA y asesora a empresas de Estados Unidos en estrategia de producto, implementación, datos y MLOps. El sector inmobiliario es una de las áreas que cubre.',
+          'Francesc es un estudio de IA aplicada operado por Francesc LLC. Diseña y construye productos de IA y asesora a empresas en estrategia de producto, implementación, datos y MLOps. El sector inmobiliario es una de las áreas que cubre.',
       },
       {
         question: '¿Qué proyectos se muestran en esta web?',
@@ -259,10 +259,19 @@ export const es: SiteContent = {
       { label: 'Términos del servicio', href: LEGAL.terms },
       { label: 'Política de cookies', href: LEGAL.cookies },
     ],
-    social: [
-      { label: 'X', href: SOCIAL.x },
-      { label: 'LinkedIn', href: SOCIAL.linkedin },
-    ],
+    social: [{ label: 'LinkedIn', href: SOCIAL.linkedin }],
     rights: 'Todos los derechos reservados.',
+  },
+  contact: {
+    copyEmail: 'Copiar dirección de correo',
+    emailCopied: 'Dirección de correo copiada al portapapeles.',
+  },
+  cookieBanner: {
+    message:
+      'Usamos cookies esenciales para que la web funcione. Si nos das tu consentimiento, usamos también cookies analíticas para entender cómo se utiliza el sitio.',
+    accept: 'Aceptar analíticas',
+    reject: 'Solo esenciales',
+    policyLabel: 'Política de cookies',
+    settings: 'Configurar cookies',
   },
 }

@@ -1,6 +1,6 @@
 import type { Metadata, Viewport } from 'next'
-import { Analytics } from '@vercel/analytics/next'
 import '../globals.css'
+import { CookieConsent } from '@/components/cookie-consent'
 import { SiteFooter } from '@/components/site-footer'
 import { SiteHeader } from '@/components/site-header'
 import { TelegramFab } from '@/components/telegram-fab'
@@ -19,7 +19,7 @@ export default function EnglishRootLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en-US" className={`${fontSans.variable} ${fontDisplay.variable} bg-background`}>
+    <html lang="en" className={`${fontSans.variable} ${fontDisplay.variable} bg-background`}>
       <body className="min-h-screen bg-background font-sans text-muted antialiased">
         <a
           href="#main"
@@ -29,9 +29,9 @@ export default function EnglishRootLayout({
         </a>
         <SiteHeader content={en} lang="en" />
         <main id="main">{children}</main>
-        <SiteFooter content={en} />
+        <SiteFooter content={en} lang="en" />
         <TelegramFab label={en.hero.telegramAria} />
-        {process.env.NODE_ENV === 'production' && <Analytics />}
+        <CookieConsent copy={en.cookieBanner} />
       </body>
     </html>
   )

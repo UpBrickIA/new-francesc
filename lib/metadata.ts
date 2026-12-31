@@ -14,8 +14,8 @@ export function buildMetadata(content: SiteContent, lang: Lang): Metadata {
     alternates: {
       canonical,
       languages: {
-        'en-US': `${SITE_URL}/`,
-        'es-US': `${SITE_URL}/es`,
+        en: `${SITE_URL}/`,
+        es: `${SITE_URL}/es`,
         'x-default': `${SITE_URL}/`,
       },
     },

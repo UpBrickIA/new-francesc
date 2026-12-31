@@ -1,5 +1,5 @@
-import Image from 'next/image'
 import Link from 'next/link'
+import { BrandLockup } from '@/components/brand-lockup'
 import type { Lang, SiteContent } from '@/lib/content/types'
 
 export function SiteHeader({ content, lang }: { content: SiteContent; lang: Lang }) {
@@ -14,24 +14,7 @@ export function SiteHeader({ content, lang }: { content: SiteContent; lang: Lang
           aria-label={header.homeLabel}
           className="flex shrink-0 items-center gap-2.5 rounded-md"
         >
-          <Image
-            src="/images/francesc-mark.png"
-            alt=""
-            aria-hidden
-            width={188}
-            height={200}
-            priority
-            className="h-8 w-auto"
-          />
-          <Image
-            src="/images/francesc-wordmark.png"
-            alt=""
-            aria-hidden
-            width={716}
-            height={112}
-            priority
-            className="h-[1.15rem] w-auto sm:h-[1.35rem]"
-          />
+          <BrandLockup priority />
         </Link>
 
         <nav aria-label={header.navLabel} className="ml-auto hidden items-center gap-7 lg:flex">

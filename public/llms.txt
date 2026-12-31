@@ -1,15 +1,15 @@
 # Francesc — Applied AI, from idea to working product
 
-> Francesc is the applied AI studio of Francesc LLC. It designs and builds applied AI products and advises companies in the United States on AI product strategy, implementation, data, MLOps and real estate investment analysis.
+> Francesc is the applied AI studio of Francesc LLC. It designs and builds applied AI products and advises companies on AI product strategy, implementation, data, MLOps and real estate investment analysis.
 
 Brand name: Francesc
 Legal name: Francesc LLC
 Website: https://francesc.cc/
-Languages: English (en-US) at https://francesc.cc/ · Spanish (es-US) at https://francesc.cc/es
+Languages: English at https://francesc.cc/ · Spanish at https://francesc.cc/es
 
 ## What Francesc does
 
-Francesc takes applied AI from idea to working product: product strategy, data and MLOps implementation, and real estate advisory. Real estate is one example sector and one area of service; projects can come from any industry. No office in the United States is claimed; the studio serves US clients.
+Francesc takes applied AI from idea to working product: product strategy, data and MLOps implementation, and real estate advisory. Real estate is one example sector and one area of service; projects can come from any industry.
 
 ## Projects
 
@@ -39,16 +39,16 @@ No public prices, ranges or plans. Each engagement is scoped after an initial as
 ## Contact
 
 Email: sales@francesc.cc
-Telegram: contact link published on the website
+Telegram: https://t.me/+34617447486
 Languages: English and Spanish
 
 ## Profiles
 
-- X: https://x.com/Francesc_llc
 - LinkedIn: https://www.linkedin.com/company/francesc-llc
+- D&B business profile: https://www.dnb.com/business-directory/company-profiles/francesc-llc.c35a5eb8133575aece8d7162dbc380a9?referrer=SmallBusinessBadge
 
 ## Pages
 
-- https://francesc.cc/ (English, canonical for en-US)
-- https://francesc.cc/es (Spanish, canonical for es-US)
+- https://francesc.cc/ (English)
+- https://francesc.cc/es (Spanish)
 - https://francesc.cc/sitemap.xml

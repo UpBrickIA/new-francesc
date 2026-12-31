@@ -2,13 +2,9 @@
 
 Lista de datos que faltan o deben confirmarse antes de publicar en producción.
 
-## 1. Enlace de Telegram (bloqueante para los CTAs de Telegram)
+## 1. Enlace de Telegram (resuelto)
 
-- Variable única: `NEXT_PUBLIC_TELEGRAM_URL` = `https://t.me/+<NUMERO>` (definida en `lib/site.ts`).
-- Mientras no exista:
-  - En vista previa (desarrollo): el icono flotante, el CTA del hero y los CTAs de servicios/partners están visibles y llevan a la sección `#contact`; nunca a un número inventado.
-  - En producción: el icono flotante y los CTAs de Telegram no se renderizan; quedan el CTA de email y el resto de la página.
-- Añadir la variable en Vars del proyecto (o en Vercel) con el número definitivo. No requiere cambios de código.
+- `TELEGRAM_URL` en `lib/site.ts` apunta a `https://t.me/+34617447486`. Todos los CTAs de Telegram (hero, servicios, partners, contacto y botón flotante) leen de ahí.
 
 ## 2. Testimonios
 
@@ -20,7 +16,7 @@ Lista de datos que faltan o deben confirmarse antes de publicar en producción.
 - El pie enlaza a los enlaces legales actuales: `https://francesc.cc/privacidad/`, `/terminos/` y `/cookies/`.
 - Si esta landing sustituye francesc.cc, hay que migrar esas páginas al nuevo proyecto o mantener redirecciones. Actualizar las URLs en `LEGAL` (`lib/site.ts`) si cambian.
 
-## 4. SEO: validación de temas con datos de búsqueda de EE. UU.
+## 4. SEO: validación de temas con datos de búsqueda
 
 Pendiente de keyword research antes de fijar titulares y textos:
 
@@ -30,11 +26,12 @@ Pendiente de keyword research antes de fijar titulares y textos:
 - AI MVP development
 - real estate due diligence consulting
 
-## 5. Datos de contacto y perfiles (tomados de la web actual, confirmar)
+## 5. Datos de contacto y perfiles
 
 - Email: `sales@francesc.cc`
-- X: https://x.com/Francesc_llc
+- Telegram: https://t.me/+34617447486
 - LinkedIn: https://www.linkedin.com/company/francesc-llc
+- D&B: sello Small Business incrustado en el pie (`components/dnb-seal.tsx`) y perfil en `sameAs` del JSON-LD.
 - Dominio de referencia / canonical asumido: `https://francesc.cc` (`SITE_URL` en `lib/site.ts`).
 
 ## 6. Partners
@@ -47,5 +44,5 @@ Pendiente de keyword research antes de fijar titulares y textos:
 
 ## 8. No declarado (por regla de contenido)
 
-- No se declara oficina en EE. UU., precios, cifras, clientes, certificaciones ni rentabilidades garantizadas.
+- No se declara ubicación ni oficina, precios, cifras, clientes, certificaciones ni rentabilidades garantizadas.
 - Los proyectos "próximamente" no se marcan como software disponible en JSON-LD (`CreativeWork` + `creativeWorkStatus: ComingSoon`).
