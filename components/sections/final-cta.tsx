@@ -5,7 +5,7 @@ import type { SiteContent } from '@/lib/content/types'
 import { CONTACT_EMAIL, getTelegramLink } from '@/lib/site'
 
 export function FinalCta({ content }: { content: SiteContent }) {
-  const { finalCta, hero, contact } = content
+  const { finalCta, hero } = content
   const telegram = getTelegramLink()
 
   return (
@@ -43,7 +43,6 @@ export function FinalCta({ content }: { content: SiteContent }) {
             email={CONTACT_EMAIL}
             mailAriaLabel={finalCta.emailAria}
             variant={telegram ? 'outline' : 'primary'}
-            labels={contact}
           />
         </div>
 

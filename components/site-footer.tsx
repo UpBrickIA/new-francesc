@@ -38,7 +38,7 @@ function FooterGroup({
 }
 
 export function SiteFooter({ content, lang }: { content: SiteContent; lang: Lang }) {
-  const { footer, contact, cookieBanner, header } = content
+  const { footer, cookieBanner, header } = content
   const homeHref = lang === 'en' ? '/' : '/es'
 
   return (
@@ -46,15 +46,11 @@ export function SiteFooter({ content, lang }: { content: SiteContent; lang: Lang
       <div className="mx-auto max-w-6xl px-5 py-14 sm:px-8 sm:py-16">
         <div className="flex flex-col gap-12 md:flex-row md:items-start md:justify-between">
           <div className="max-w-sm">
-            <Link
-              href={homeHref}
-              aria-label={header.homeLabel}
-              className="header-gradient inline-flex items-center rounded-xl px-3.5 py-2.5 shadow-[0_1px_0_rgba(0,0,0,0.28)]"
-            >
+            <Link href={homeHref} aria-label={header.homeLabel} className="inline-flex items-center rounded-md">
               <BrandLockup />
             </Link>
             <p className="mt-4 text-sm leading-relaxed text-muted">{footer.tagline}</p>
-            <EmailInlineLink email={CONTACT_EMAIL} labels={contact} />
+            <EmailInlineLink email={CONTACT_EMAIL} />
           </div>
 
           <div className="grid grid-cols-2 gap-10 sm:gap-20">

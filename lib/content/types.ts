@@ -130,10 +130,6 @@ export type SiteContent = {
     social: LinkItem[]
     rights: string
   }
-  contact: {
-    copyEmail: string
-    emailCopied: string
-  }
   cookieBanner: {
     message: string
     accept: string

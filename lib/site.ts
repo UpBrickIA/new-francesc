@@ -14,7 +14,6 @@ export const LEGAL = {
   cookies: 'https://francesc.cc/cookies/',
 }
 
-export const DNB_DUNS = 'c35a5eb8133575aece8d7162dbc380a9'
 export const DNB_PROFILE_URL =
   'https://www.dnb.com/business-directory/company-profiles/francesc-llc.c35a5eb8133575aece8d7162dbc380a9?referrer=SmallBusinessBadge'
 

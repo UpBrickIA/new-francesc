@@ -262,10 +262,6 @@ export const es: SiteContent = {
     social: [{ label: 'LinkedIn', href: SOCIAL.linkedin }],
     rights: 'Todos los derechos reservados.',
   },
-  contact: {
-    copyEmail: 'Copiar dirección de correo',
-    emailCopied: 'Dirección de correo copiada al portapapeles.',
-  },
   cookieBanner: {
     message:
       'Usamos cookies esenciales para que la web funcione. Si nos das tu consentimiento, usamos también cookies analíticas para entender cómo se utiliza el sitio.',
