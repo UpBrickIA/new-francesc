@@ -11,7 +11,11 @@ export function Partners({ content }: { content: SiteContent }) {
   return (
     <section id="partners" aria-labelledby="partners-title" className="border-t border-border/70">
       <div className="mx-auto max-w-6xl px-5 py-16 sm:px-8 sm:py-20">
-        <div className="grid items-center gap-8 rounded-3xl border border-border bg-card px-6 py-12 sm:px-12 lg:grid-cols-12 lg:gap-12 lg:px-14">
+        <div
+          data-reveal
+          data-spotlight
+          className="grid items-center gap-8 rounded-3xl border border-border bg-card px-6 py-12 sm:px-12 lg:grid-cols-12 lg:gap-12 lg:px-14"
+        >
           <div className="lg:col-span-8">
             <p className="field-label">{partners.eyebrow}</p>
             <h2

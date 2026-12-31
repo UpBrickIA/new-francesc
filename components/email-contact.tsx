@@ -6,7 +6,7 @@ const ACTION_BASE =
 
 const ACTION_VARIANTS = {
   primary:
-    'border-border bg-ink text-foreground shadow-[inset_0_1px_0_rgba(240,226,194,0.06)] hover:border-bronze/70 hover:shadow-[0_0_32px_rgba(201,148,86,0.22)]',
+    'btn-sheen border-border bg-ink text-foreground shadow-[inset_0_1px_0_rgba(240,226,194,0.08),0_0_28px_-10px_rgba(201,148,86,0.55)] hover:border-bronze/70 hover:shadow-[0_0_36px_rgba(201,148,86,0.28)]',
   outline: 'border-border bg-transparent text-foreground hover:border-bronze/60 hover:bg-sand/[0.04]',
 }
 

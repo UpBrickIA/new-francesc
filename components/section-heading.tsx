@@ -27,7 +27,10 @@ export function SectionHeading({
   )
 
   return (
-    <div className={align === 'center' ? 'mx-auto max-w-3xl text-center' : 'max-w-3xl'}>
+    <div
+      data-reveal
+      className={align === 'center' ? 'mx-auto max-w-3xl text-center' : 'max-w-3xl'}
+    >
       <p className="field-label">{eyebrow}</p>
       <h2
         id={id}

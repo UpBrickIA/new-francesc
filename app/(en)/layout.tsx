@@ -4,6 +4,7 @@ import { CookieConsent } from '@/components/cookie-consent'
 import { SiteFooter } from '@/components/site-footer'
 import { SiteHeader } from '@/components/site-header'
 import { TelegramFab } from '@/components/telegram-fab'
+import { VisualEffects } from '@/components/visual-effects'
 import { en } from '@/lib/content/en'
 import { fontDisplay, fontRoboto, fontSans } from '@/lib/fonts'
 import { buildMetadata } from '@/lib/metadata'
@@ -35,6 +36,7 @@ export default function EnglishRootLayout({
         <SiteFooter content={en} lang="en" />
         <TelegramFab label={en.hero.telegramAria} />
         <CookieConsent copy={en.cookieBanner} />
+        <VisualEffects />
       </body>
     </html>
   )

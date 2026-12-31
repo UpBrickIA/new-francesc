@@ -1,5 +1,6 @@
 import { Plus } from 'lucide-react'
 import type { SiteContent } from '@/lib/content/types'
+import { revealDelay } from '@/lib/motion'
 
 export function Faq({ content }: { content: SiteContent }) {
   const { faq } = content
@@ -7,7 +8,7 @@ export function Faq({ content }: { content: SiteContent }) {
   return (
     <section id="faq" aria-labelledby="faq-title" className="border-t border-border/70">
       <div className="mx-auto grid max-w-6xl gap-10 px-5 py-20 sm:px-8 sm:py-28 lg:grid-cols-12 lg:gap-12">
-        <div className="lg:col-span-4">
+        <div data-reveal className="lg:col-span-4">
           <p className="field-label">{faq.eyebrow}</p>
           <h2
             id="faq-title"
@@ -19,8 +20,13 @@ export function Faq({ content }: { content: SiteContent }) {
         </div>
 
         <div className="border-t border-border lg:col-span-8">
-          {faq.items.map((item) => (
-            <details key={item.question} className="group border-b border-border py-5">
+          {faq.items.map((item, index) => (
+            <details
+              key={item.question}
+              data-reveal
+              style={revealDelay(index * 70)}
+              className="group border-b border-border py-5"
+            >
               <summary className="flex cursor-pointer list-none items-center justify-between gap-6 text-left font-display text-lg font-semibold tracking-[-0.01em] text-foreground [&::-webkit-details-marker]:hidden">
                 {item.question}
                 <Plus

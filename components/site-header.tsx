@@ -8,7 +8,10 @@ export function SiteHeader({ content, lang }: { content: SiteContent; lang: Lang
   const homeHref = lang === 'en' ? '/' : '/es'
 
   return (
-    <header className="header-gradient sticky top-0 z-40 shadow-[0_1px_0_rgba(0,0,0,0.28)]">
+    <header
+      data-site-header
+      className="header-gradient sticky top-0 z-40 shadow-[0_1px_0_rgba(0,0,0,0.28)] transition-shadow duration-300 data-[scrolled=true]:shadow-[0_1px_0_rgba(0,0,0,0.28),0_14px_34px_-14px_rgba(0,0,0,0.6)]"
+    >
       <div className="mx-auto flex h-16 max-w-6xl items-center gap-3 px-5 sm:px-8">
         <Link
           href={homeHref}
@@ -45,7 +48,7 @@ export function SiteHeader({ content, lang }: { content: SiteContent; lang: Lang
           </Link>
           <a
             href="#contact"
-            className="rounded-full bg-header-ink px-4 py-2 font-roboto text-[13px] font-semibold italic text-sand transition-colors hover:bg-header-ink/90"
+            className="btn-sheen rounded-full bg-header-ink px-4 py-2 font-roboto text-[13px] font-semibold italic text-sand transition-colors hover:bg-header-ink/90"
           >
             {header.contactCta}
           </a>
