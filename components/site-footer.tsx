@@ -61,7 +61,7 @@ export function SiteFooter({ content, lang }: { content: SiteContent; lang: Lang
 
         <div className="mt-12 flex flex-col gap-6 border-t border-border pt-6 sm:flex-row sm:items-end sm:justify-between">
           <div className="flex flex-col items-start gap-3">
-            <p className="text-xs text-muted/80">{`© ${COPYRIGHT_YEAR} ${LEGAL_NAME}. ${footer.rights}`}</p>
+            <p className="font-roboto text-xs font-medium italic text-muted/80">{`© ${COPYRIGHT_YEAR} ${LEGAL_NAME}. ${footer.rights}`}</p>
             <CookieSettingsButton label={cookieBanner.settings} />
           </div>
           <DnbSeal />

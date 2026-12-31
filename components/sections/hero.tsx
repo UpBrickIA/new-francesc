@@ -20,7 +20,7 @@ export function Hero({ content }: { content: SiteContent }) {
           target="_blank"
           rel="noopener noreferrer"
           aria-label={hero.badge.ariaLabel}
-          className="inline-flex items-center gap-2 rounded-full border border-bronze/40 bg-bronze/10 px-3.5 py-1.5 text-xs font-semibold tracking-[0.02em] text-sand transition-colors hover:border-bronze/70"
+          className="inline-flex items-center gap-2 rounded-full border border-bronze/40 bg-bronze/10 px-3.5 py-1.5 font-roboto text-xs font-semibold italic tracking-[0.02em] text-sand transition-colors hover:border-bronze/70"
         >
           <span aria-hidden className="relative flex h-1.5 w-1.5">
             <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-bronze opacity-70 motion-reduce:hidden" />
@@ -32,7 +32,7 @@ export function Hero({ content }: { content: SiteContent }) {
 
         <h1
           id="hero-title"
-          className="mx-auto mt-8 max-w-5xl font-display text-[clamp(2.6rem,7.2vw,5.5rem)] font-extrabold leading-[0.98] tracking-[-0.035em] text-foreground text-balance [text-shadow:0_0_70px_rgba(235,214,163,0.16)]"
+          className="mx-auto mt-8 max-w-5xl font-roboto text-[clamp(2.6rem,7.2vw,5.5rem)] font-medium italic leading-[0.98] tracking-[-0.035em] text-foreground text-balance [text-shadow:0_0_70px_rgba(235,214,163,0.16)]"
         >
           {hero.titleLead}{' '}
           <span className="block italic font-semibold tracking-[-0.02em]">{hero.titleAccent}</span>
@@ -61,7 +61,9 @@ export function Hero({ content }: { content: SiteContent }) {
 
         <ul className="mt-14 flex flex-wrap items-center justify-center gap-x-8 gap-y-2 text-[11px] font-semibold uppercase tracking-[0.2em] text-muted">
           {hero.focus.map((item) => (
-            <li key={item}>{item}</li>
+            <li key={item} className="font-roboto font-medium italic">
+              {item}
+            </li>
           ))}
         </ul>
       </div>

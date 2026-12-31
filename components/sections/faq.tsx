@@ -11,7 +11,7 @@ export function Faq({ content }: { content: SiteContent }) {
           <p className="field-label">{faq.eyebrow}</p>
           <h2
             id="faq-title"
-            className="mt-4 font-display text-3xl font-extrabold leading-[1.05] tracking-[-0.025em] text-foreground text-balance sm:text-4xl"
+            className="mt-4 font-roboto text-3xl font-medium italic leading-[1.05] tracking-[-0.025em] text-foreground text-balance sm:text-4xl"
           >
             {faq.title}
           </h2>

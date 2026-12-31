@@ -31,7 +31,7 @@ export function SectionHeading({
       <p className="field-label">{eyebrow}</p>
       <h2
         id={id}
-        className="mt-4 font-display text-3xl font-extrabold leading-[1.05] tracking-[-0.025em] text-foreground text-balance sm:text-4xl lg:text-[2.75rem]"
+        className="mt-4 font-roboto text-3xl font-medium italic leading-[1.05] tracking-[-0.025em] text-foreground text-balance sm:text-4xl lg:text-[2.75rem]"
       >
         {titleNode}
       </h2>

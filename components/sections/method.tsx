@@ -21,7 +21,7 @@ export function Method({ content }: { content: SiteContent }) {
                 <span className="font-display text-sm font-bold tracking-[0.18em] text-bronze">
                   {String(index + 1).padStart(2, '0')}
                 </span>
-                <h3 className="mt-4 font-display text-xl font-bold tracking-[-0.01em] text-foreground">
+                <h3 className="mt-4 font-roboto text-xl font-medium italic tracking-[-0.01em] text-foreground">
                   {step.title}
                 </h3>
                 <p className="mt-2 text-sm leading-relaxed text-muted">{step.description}</p>
@@ -30,7 +30,7 @@ export function Method({ content }: { content: SiteContent }) {
           </ol>
 
           <aside className="rounded-2xl border border-border bg-card p-6 sm:p-8 lg:col-span-5">
-            <h3 className="font-display text-xl font-bold tracking-[-0.01em] text-foreground">
+            <h3 className="font-roboto text-xl font-medium italic tracking-[-0.01em] text-foreground">
               {method.deliverablesTitle}
             </h3>
             <ul className="mt-5 space-y-3">

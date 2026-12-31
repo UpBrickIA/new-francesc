@@ -5,7 +5,7 @@ import { SiteFooter } from '@/components/site-footer'
 import { SiteHeader } from '@/components/site-header'
 import { TelegramFab } from '@/components/telegram-fab'
 import { es } from '@/lib/content/es'
-import { fontDisplay, fontSans } from '@/lib/fonts'
+import { fontDisplay, fontRoboto, fontSans } from '@/lib/fonts'
 import { buildMetadata } from '@/lib/metadata'
 
 export const metadata: Metadata = buildMetadata(es, 'es')
@@ -19,7 +19,10 @@ export default function SpanishRootLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="es" className={`${fontSans.variable} ${fontDisplay.variable} bg-background`}>
+    <html
+      lang="es"
+      className={`${fontSans.variable} ${fontDisplay.variable} ${fontRoboto.variable} bg-background`}
+    >
       <body className="min-h-screen bg-background font-sans text-muted antialiased">
         <a
           href="#main"

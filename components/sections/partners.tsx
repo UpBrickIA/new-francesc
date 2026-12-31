@@ -16,7 +16,7 @@ export function Partners({ content }: { content: SiteContent }) {
             <p className="field-label">{partners.eyebrow}</p>
             <h2
               id="partners-title"
-              className="mt-4 font-display text-3xl font-extrabold leading-[1.05] tracking-[-0.025em] text-foreground text-balance sm:text-4xl"
+              className="mt-4 font-roboto text-3xl font-medium italic leading-[1.05] tracking-[-0.025em] text-foreground text-balance sm:text-4xl"
             >
               {partners.title}
             </h2>

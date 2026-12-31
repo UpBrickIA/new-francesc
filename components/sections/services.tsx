@@ -39,7 +39,7 @@ export function Services({ content }: { content: SiteContent }) {
               <div className="lg:col-span-5">
                 <h3
                   id={`service-${service.id}`}
-                  className="font-display text-2xl font-bold leading-tight tracking-[-0.015em] text-foreground text-balance sm:text-[1.75rem]"
+                  className="font-roboto text-2xl font-medium italic leading-tight tracking-[-0.015em] text-foreground text-balance sm:text-[1.75rem]"
                 >
                   {service.name}
                 </h3>

@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import { BrandLockup } from '@/components/brand-lockup'
 import type { Lang, SiteContent } from '@/lib/content/types'
+import { cn } from '@/lib/utils'
 
 export function SiteHeader({ content, lang }: { content: SiteContent; lang: Lang }) {
   const { header } = content
@@ -18,11 +19,14 @@ export function SiteHeader({ content, lang }: { content: SiteContent; lang: Lang
         </Link>
 
         <nav aria-label={header.navLabel} className="ml-auto hidden items-center gap-7 lg:flex">
-          {header.nav.map((item) => (
+          {header.nav.map((item, index) => (
             <a
               key={item.id}
               href={`#${item.id}`}
-              className="text-[13px] font-semibold tracking-[0.01em] text-header-ink/80 transition-colors hover:text-header-ink"
+              className={cn(
+                'text-[13px] font-semibold italic tracking-[0.01em] text-header-ink/80 transition-colors hover:text-header-ink',
+                index < header.nav.length - 1 && 'font-roboto',
+              )}
             >
               {item.label}
             </a>
@@ -35,13 +39,13 @@ export function SiteHeader({ content, lang }: { content: SiteContent; lang: Lang
             hrefLang={header.langSwitch.lang}
             lang={header.langSwitch.lang}
             aria-label={header.langSwitch.ariaLabel}
-            className="rounded-full border border-header-ink/25 px-2.5 py-1 text-xs font-bold tracking-[0.08em] text-header-ink transition-colors hover:border-header-ink/60"
+            className="rounded-full border border-header-ink/25 px-2.5 py-1 font-roboto text-xs font-bold italic tracking-[0.08em] text-header-ink transition-colors hover:border-header-ink/60"
           >
             {header.langSwitch.label}
           </Link>
           <a
             href="#contact"
-            className="rounded-full bg-header-ink px-4 py-2 text-[13px] font-semibold text-sand transition-colors hover:bg-header-ink/90"
+            className="rounded-full bg-header-ink px-4 py-2 font-roboto text-[13px] font-semibold italic text-sand transition-colors hover:bg-header-ink/90"
           >
             {header.contactCta}
           </a>

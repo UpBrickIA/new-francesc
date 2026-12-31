@@ -65,7 +65,7 @@ export function Projects({ content }: { content: SiteContent }) {
                 />
               </div>
 
-              <h3 className="mt-6 font-display text-2xl font-bold tracking-[-0.01em] text-foreground">
+              <h3 className="mt-6 font-roboto text-2xl font-medium italic tracking-[-0.01em] text-foreground">
                 {project.name}
               </h3>
               <p className="mt-1.5 text-[11px] font-semibold uppercase tracking-[0.16em] text-bronze">
@@ -78,7 +78,7 @@ export function Projects({ content }: { content: SiteContent }) {
                   href={project.href}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="mt-6 inline-flex items-center gap-1.5 self-start text-sm font-semibold text-foreground underline-offset-4 hover:underline"
+                  className="mt-6 inline-flex items-center gap-1.5 self-start font-roboto text-sm font-medium italic text-foreground underline-offset-4 hover:underline"
                 >
                   {project.linkLabel}
                   <ArrowUpRight aria-hidden className="h-4 w-4" />

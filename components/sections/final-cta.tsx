@@ -18,7 +18,7 @@ export function FinalCta({ content }: { content: SiteContent }) {
         <p className="field-label">{finalCta.eyebrow}</p>
         <h2
           id="contact-title"
-          className="mt-5 font-display text-[clamp(2.25rem,5.5vw,4rem)] font-extrabold leading-[1.02] tracking-[-0.03em] text-foreground text-balance"
+          className="mt-5 font-roboto text-[clamp(2.25rem,5.5vw,4rem)] font-medium italic leading-[1.02] tracking-[-0.03em] text-foreground text-balance"
         >
           {finalCta.titleLead}{' '}
           <span className="block italic font-semibold tracking-[-0.02em]">{finalCta.titleAccent}</span>
