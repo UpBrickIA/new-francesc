@@ -1,0 +1,27 @@
+import type { MetadataRoute } from 'next'
+import { SITE_URL } from '@/lib/site'
+
+export default function sitemap(): MetadataRoute.Sitemap {
+  const lastModified = new Date()
+  const languages = {
+    'en-US': `${SITE_URL}/`,
+    'es-US': `${SITE_URL}/es`,
+  }
+
+  return [
+    {
+      url: `${SITE_URL}/`,
+      lastModified,
+      changeFrequency: 'monthly',
+      priority: 1,
+      alternates: { languages },
+    },
+    {
+      url: `${SITE_URL}/es`,
+      lastModified,
+      changeFrequency: 'monthly',
+      priority: 1,
+      alternates: { languages },
+    },
+  ]
+}
